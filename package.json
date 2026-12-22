@@ -1,0 +1,39 @@
+{
+  "name": "huekit",
+  "version": "0.1.0",
+  "description": "One brand colour in, a readable light and dark palette out: CSS variables, Tailwind v4 theme, design tokens and a preview page.",
+  "type": "module",
+  "bin": {
+    "huekit": "bin/huekit.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "color",
+    "palette",
+    "oklch",
+    "accessibility",
+    "wcag",
+    "dark-mode",
+    "design-tokens",
+    "tailwindcss",
+    "css",
+    "cli",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/huekit.git"
+  }
+}
